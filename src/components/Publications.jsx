@@ -2,6 +2,14 @@ import { publications } from '../data';
 import { Icon } from '../utils/icons';
 import SectionHeading from './common/SectionHeading';
 
+function Wrapper({ url, className, children }) {
+  return url ? (
+    <a href={url} target="_blank" rel="noreferrer" className={className}>{children}</a>
+  ) : (
+    <div className={className}>{children}</div>
+  );
+}
+
 export default function Publications() {
   const { areas, articles } = publications;
   return (
@@ -20,11 +28,9 @@ export default function Publications() {
         ) : (
           <div className="grid gap-5 md:grid-cols-2">
             {articles.map((a) => (
-              <a
+              <Wrapper
                 key={a.id}
-                href={a.url}
-                target="_blank"
-                rel="noreferrer"
+                url={a.url}
                 className="group flex items-start gap-4 rounded border border-slate-200 bg-slate-50 p-5 transition hover:border-gold hover:shadow-lg"
               >
                 <Icon name="newspaper" size={26} className="mt-1 shrink-0 text-gold" />
@@ -34,8 +40,8 @@ export default function Publications() {
                     {a.outlet} {a.year && `· ${a.year}`}
                   </p>
                 </div>
-                <Icon name="external" size={16} className="text-slate-400" />
-              </a>
+                {a.url && <Icon name="external" size={16} className="text-slate-400" />}
+              </Wrapper>
             ))}
           </div>
         )}

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { contact, contactSection, socialLinks } from '../data';
+import { contact, contactSection, socialLinks, profile } from '../data';
 import { Icon } from '../utils/icons';
 import SectionHeading from './common/SectionHeading';
 
@@ -21,6 +21,7 @@ export default function Contact() {
   };
 
   const rows = [
+    { icon: 'location', label: 'Location', value: profile.location },
     { icon: 'mail', label: 'Email', value: contact.email, href: `mailto:${contact.email}` },
     { icon: 'phone', label: 'Mobile', value: contact.phoneDisplay, href: `tel:${contact.phone}` },
     { icon: 'whatsapp', label: 'WhatsApp', value: contact.phoneDisplay, href: `https://wa.me/${contact.whatsapp}` },
@@ -40,9 +41,10 @@ export default function Contact() {
               <a
                 key={r.label}
                 href={r.href}
+                onClick={r.href ? undefined : (e) => e.preventDefault()}
                 target={r.label === 'WhatsApp' ? '_blank' : undefined}
                 rel="noreferrer"
-                className="flex items-center gap-4 border-b border-white/10 py-4 text-white transition hover:text-gold"
+                className={`flex items-center gap-4 border-b border-white/10 py-4 text-white transition ${r.href ? 'hover:text-gold' : 'cursor-default'}`}
               >
                 <Icon name={r.icon} size={22} className="text-gold" />
                 <span>

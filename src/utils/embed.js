@@ -57,3 +57,17 @@ export function getThumbnail(item) {
 export function googlePreviewUrl(url) {
   return url;
 }
+
+// Canva: accepts edit/view links that contain the share token.
+export function canvaParts(url = '') {
+  const m = url.match(/canva\.com\/design\/(DA[\w-]+)\/([\w-]+)\//);
+  return m ? { id: m[1], token: m[2] } : null;
+}
+export function canvaEmbedUrl(url) {
+  const p = canvaParts(url);
+  return p ? `https://www.canva.com/design/${p.id}/${p.token}/view?embed` : null;
+}
+export function canvaViewUrl(url) {
+  const p = canvaParts(url);
+  return p ? `https://www.canva.com/design/${p.id}/${p.token}/view` : url;
+}

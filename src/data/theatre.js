@@ -29,6 +29,11 @@ export const theatre = {
       description: 'Using performance and storytelling as tools for awareness, engagement and social impact.',
     },
   ],
+  // Photo gallery. Files live in public/images/photos/. Add more objects to grow it.
+  gallery: [
+    { src: '/images/photos/stage-dance.jpg', alt: 'Stage dance performance', caption: 'An early stage dance performance', position: 'center 30%' },
+    { src: '/images/photos/stage-hosting.jpg', alt: 'Hosting on stage with two participants', caption: 'On stage with fellow participants at a community event', position: 'center 20%' },
+  ],
   // Performance videos/photos to embed. Same shape as projects.js (type, url, title).
   // Example: { id: 'street-1', type: 'youtube', title: 'Street Theatre', url: 'https://youtu.be/xxxx' }
   media: [],

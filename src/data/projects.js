@@ -18,7 +18,7 @@ export const projects = [
     type: 'facebook-video',
     url: 'https://www.facebook.com/reel/1504665291803828',
     description: 'Documentary film following AKRSP’s journey of building resilient communities across Pakistan.',
-    thumbnail: '',
+    thumbnail: '/images/thumbs/akrsp-mountains-to-coast.jpg',
     featured: true,
   },
   {
@@ -29,7 +29,7 @@ export const projects = [
     type: 'facebook-video',
     url: 'https://www.facebook.com/reel/1356191479604497',
     description: 'An expository documentary created for International Women’s Day.',
-    thumbnail: '',
+    thumbnail: '/images/thumbs/womens-day-expository.jpg',
     featured: true,
   },
   {
@@ -61,7 +61,7 @@ export const projects = [
     type: 'facebook-video',
     url: 'https://www.facebook.com/reel/4068250563206337',
     description: 'Commercial work for a garments product, from concept to final cut.',
-    thumbnail: '',
+    thumbnail: '/images/thumbs/garments-commercial.jpg',
     featured: true,
   },
   {
@@ -72,7 +72,7 @@ export const projects = [
     type: 'facebook-video',
     url: 'https://www.facebook.com/reel/29561085880242293',
     description: 'Short-form reel showcasing visual storytelling.',
-    thumbnail: '',
+    thumbnail: '/images/thumbs/reel-example.jpg',
   },
   {
     id: 'lhdp-facebook-page',
@@ -82,6 +82,6 @@ export const projects = [
     type: 'facebook-page',
     url: 'https://www.facebook.com/LHDPMedia',
     description: 'I run the organization’s Facebook page as communication lead, from content planning to publishing.',
-    thumbnail: '',
+    thumbnail: '/images/thumbs/lhdp-facebook-page.jpg',
   },
 ];

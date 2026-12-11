@@ -28,6 +28,23 @@ export default function Theatre() {
           ))}
         </div>
 
+        {theatre.gallery?.length > 0 && (
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            {theatre.gallery.map((g) => (
+              <figure key={g.src} className="group overflow-hidden rounded border border-white/10 bg-black">
+                <img
+                  src={g.src}
+                  alt={g.alt}
+                  loading="lazy"
+                  style={{ objectPosition: g.position }}
+                  className="h-80 w-full object-cover transition duration-500 group-hover:scale-105 md:h-[28rem]"
+                />
+                <figcaption className="bg-navy p-3 text-sm text-white/85">{g.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
+
         {theatre.media.length > 0 && (
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {theatre.media.map((m) => {

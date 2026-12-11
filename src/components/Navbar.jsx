@@ -31,7 +31,8 @@ export default function Navbar() {
       }`}
     >
       <div className="container-x flex h-16 items-center justify-between">
-        <a href="#home" className="font-display text-xl font-bold text-white">
+        <a href="#home" className="flex items-center gap-2 font-display text-xl font-bold text-white">
+          {profile.logo && <img src={profile.logo} alt="" className="h-9 w-9 object-contain" />}
           {profile.creativeName}
           <span className="text-gold">.</span>
         </a>

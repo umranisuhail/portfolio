@@ -7,8 +7,9 @@ export const profile = {
   yearsOfExperience: 15,
   // Put your photo at public/images/profile.jpg (falls back to initials if missing)
   photo: '/images/profile.jpg',
+  logo: '/images/logo.png',
   heroBackdrop: '', // optional: '/images/hero.jpg'
-  location: 'Sindh, Pakistan',
+  location: 'Hyderabad / Karachi, Sindh, Pakistan',
   productionHouse: 'Raj Media Productions',
 };
 
@@ -18,14 +19,14 @@ export const contact = {
   phone: '03003004191',
   // WhatsApp needs the international format without + or leading zero
   whatsapp: '923003004191',
-  linkedin: '', // e.g. 'https://www.linkedin.com/in/your-profile'
+  linkedin: 'https://www.linkedin.com/in/suhail-umrani-raj-b9832a89',
 };
 
 // Add or remove entries freely; empty urls are hidden automatically.
 export const socialLinks = [
   { id: 'facebook', label: 'Facebook (LHDP Media)', url: 'https://www.facebook.com/LHDPMedia' },
   { id: 'pinterest', label: 'Pinterest Photography', url: 'https://www.pinterest.com/aliasRaj83/alias-raj-photography/' },
-  { id: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/watch?v=P3pkyVGycTA' },
+  { id: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/@aliasraj7477' },
   { id: 'instagram', label: 'Instagram', url: '' },
   { id: 'linkedin', label: 'LinkedIn', url: contact.linkedin },
 ];

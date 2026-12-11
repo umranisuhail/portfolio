@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Projects from './components/Projects';
 import Photography from './components/Photography';
+import Design from './components/Design';
 import Theatre from './components/Theatre';
 import Publications from './components/Publications';
 import Documents from './components/Documents';
@@ -19,6 +20,7 @@ export default function App() {
         <About />
         <Projects />
         <Photography />
+        <Design />
         <Theatre />
         <Publications />
         <Documents />
